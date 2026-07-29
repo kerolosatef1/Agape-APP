@@ -70,15 +70,21 @@ Two decisions shaped everything:
 
 **Service & follow-up**
 
-| Classes | Children | Attendance | Needys |
+| Classes | Children | Attendance | Seasons |
 |:---:|:---:|:---:|:---:|
-| ![](./screenshots/classes.png) | ![](./screenshots/children.png) | ![](./screenshots/attendance.png) | ![](./screenshots/needys.png) |
+| ![](./assets/ScreenShoots/cLASSES.jpeg) | ![](./assets/ScreenShoots/Children.jpeg) | ![](./assets/ScreenShoots/Manual-Attendance.jpeg) | ![](./assets/ScreenShoots/Seasons.jpeg) |
 
 **Resources & festival**
 
 | Budget | Cantine | Stock | Festival |
 |:---:|:---:|:---:|:---:|
-| ![](./screenshots/budget.png) | ![](./screenshots/cantine.png) | ![](./screenshots/stock.png) | ![](./screenshots/festival.png) |
+| ![](./assets/ScreenShoots/Budget.jpeg) | ![](./assets/ScreenShoots/Cantine.jpeg) | ![](./assets/ScreenShoots/Stock1.jpeg) | ![](./assets/ScreenShoots/Festival1.jpeg) |
+
+**Scan QR & Exports**
+
+| Attendance Scan QR | Export All Cards | Children ID | Recive |
+|:---:|:---:|:---:|:---:|
+| ![](./assets/ScreenShoots/Scan-QR-Attendance.jpeg) | ![](./assets/ScreenShoots/ExportAllCard.jpeg) | ![](./assets/ScreenShoots/ChildrenID.jpeg) | ![](./assets/ScreenShoots/Recive.jpeg) |
 
 ---
 
