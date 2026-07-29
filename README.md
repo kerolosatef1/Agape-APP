@@ -60,7 +60,7 @@ Two decisions shaped everything:
 
 | Login | Register | 
 |:---:|:---:|:---:|
-| ![](./screenshots/login.png) | ![](./screenshots/register.png) | ![](./screenshots/forgot.png) |
+| ![](./assets/ScreenShoots/Budget.jpeg) | ![](./screenshots/register.png) | ![](./screenshots/forgot.png) |
 
 **Home & identity**
 
