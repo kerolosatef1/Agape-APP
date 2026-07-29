@@ -58,9 +58,9 @@ Two decisions shaped everything:
 
 **Auth & onboarding**
 
-| Login | Register | 
+| Login | Forget | 
 |:---:|:---:|:---:|
-| ![](./assets/ScreenShoots/Budget.jpeg) | ![](./screenshots/register.png) | ![](./screenshots/forgot.png) |
+| ![](./assets/ScreenShoots/login.jpeg) | ![](./assets/ScreenShoots/forget.jpeg)  |
 
 **Home & identity**
 
