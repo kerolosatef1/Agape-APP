@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.png" width="120" alt="Agápē" />
+<img src="./assets/adaptive-icon.png" width="120" alt="Agápē" />
 
 # Agápē — Church Management (Mobile)
 
@@ -54,11 +54,11 @@ Two decisions shaped everything:
 
 ## Screenshots
 
-> Drop screenshots into `./screenshots/` and the tables below will render them.
+
 
 **Auth & onboarding**
 
-| Login | Register | Forgot password |
+| Login | Register | 
 |:---:|:---:|:---:|
 | ![](./screenshots/login.png) | ![](./screenshots/register.png) | ![](./screenshots/forgot.png) |
 
