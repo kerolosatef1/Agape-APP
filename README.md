@@ -84,7 +84,7 @@ Two decisions shaped everything:
 
 | Attendance Scan QR | Export All Cards | Children ID | Recive |
 |:---:|:---:|:---:|:---:|
-| ![](./assets/ScreenShoots/Scan-QR-Attendance.jpeg) ![](./assets/ScreenShoots/Scan.jpeg) | ![](./assets/ScreenShoots/ExportAllCard.jpeg) | ![](./assets/ScreenShoots/ChildrenID.jpeg) | ![](./assets/ScreenShoots/Recive.jpeg) |![](./assets/ScreenShoots/Scan.jpeg) 
+|  ![](./assets/ScreenShoots/Scan.jpeg) | ![](./assets/ScreenShoots/ExportAllCard.jpeg) | ![](./assets/ScreenShoots/ChildrenID.jpeg) | ![](./assets/ScreenShoots/Recive.jpeg) |![](./assets/ScreenShoots/Scan.jpeg) 
 
 ---
 
