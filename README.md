@@ -64,9 +64,9 @@ Two decisions shaped everything:
 
 **Home & identity**
 
-| Home hub | Notifications | Profile |
+| Home hub | Settings | Profile |
 |:---:|:---:|:---:|
-| ![](./screenshots/home.png) | ![](./screenshots/notifications.png) | ![](./screenshots/profile.png) |
+| ![](./assets/ScreenShoots/home.jpeg) | ![](./assets/ScreenShoots/Settings.jpg.jpeg) | ![](./assets/ScreenShoots/Profile.jpeg) |
 
 **Service & follow-up**
 
