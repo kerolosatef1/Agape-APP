@@ -56,11 +56,11 @@ Two decisions shaped everything:
 
 
 
-**Auth & onboarding**
+**Auth**
 
-| Login | Forget | 
+| Login | Forget | Register
 |:---:|:---:|:---:|
-| ![](./assets/ScreenShoots/lOGIN.jpeg) | ![](./assets/ScreenShoots/fORGET.jpeg)  |
+| ![](./assets/ScreenShoots/lOGIN.jpeg) | ![](./assets/ScreenShoots/fORGET.jpeg)  |  ![](./assets/ScreenShoots/register.jpeg)
 
 **Home & identity**
 
