@@ -60,7 +60,7 @@ Two decisions shaped everything:
 
 | Login | Forget | 
 |:---:|:---:|:---:|
-| ![](./assets/ScreenShoots/login.jpeg) | ![](./assets/ScreenShoots/forget.jpeg)  |
+| ![](./assets/ScreenShoots/lOGIN.jpeg) | ![](./assets/ScreenShoots/fORGET.jpeg)  |
 
 **Home & identity**
 
@@ -84,7 +84,7 @@ Two decisions shaped everything:
 
 | Attendance Scan QR | Export All Cards | Children ID | Recive |
 |:---:|:---:|:---:|:---:|
-| ![](./assets/ScreenShoots/Scan-QR-Attendance.jpeg) | ![](./assets/ScreenShoots/ExportAllCard.jpeg) | ![](./assets/ScreenShoots/ChildrenID.jpeg) | ![](./assets/ScreenShoots/Recive.jpeg) |
+| ![](./assets/ScreenShoots/Scan-QR-Attendance.jpeg) ![](./assets/ScreenShoots/Scan.jpeg) | ![](./assets/ScreenShoots/ExportAllCard.jpeg) | ![](./assets/ScreenShoots/ChildrenID.jpeg) | ![](./assets/ScreenShoots/Recive.jpeg) |![](./assets/ScreenShoots/Scan.jpeg) 
 
 ---
 
