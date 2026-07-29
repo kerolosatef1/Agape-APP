@@ -66,7 +66,7 @@ Two decisions shaped everything:
 
 | Home hub | Settings | Profile |
 |:---:|:---:|:---:|
-| ![](./assets/ScreenShoots/home.jpeg) | ![](./assets/ScreenShoots/Settings.jpg.jpeg) | ![](./assets/ScreenShoots/Profile.jpeg) |
+| ![](./assets/ScreenShoots/Home.jpeg) | ![](./assets/ScreenShoots/Settings.jpg.jpeg) | ![](./assets/ScreenShoots/Profile.jpeg) |
 
 **Service & follow-up**
 
