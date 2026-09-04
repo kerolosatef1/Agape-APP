@@ -258,12 +258,6 @@ Path alias `@/` → `./src/`. Tailwind classes work via NativeWind; global style
 ## Environment
 
 Create `.env` at the project root:
-
-```env
-EXPO_PUBLIC_API_BASE_URL=https://church-service.runasp.net/api
-EXPO_PUBLIC_IMAGE_BASE_URL=https://church-service.runasp.net
-```
-
 `EXPO_PUBLIC_*` vars are inlined into the bundle at build time. **They are not automatically uploaded to EAS** — register them per-environment, or the production build reads `undefined`:
 
 ```bash
